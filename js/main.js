@@ -127,6 +127,16 @@
   });
 
   /**
+   * Language switch: keep the visitor on the section being read
+   */
+  on('click', '.lang-switch a', function() {
+    let current = select('section[id]', true)
+      .filter(section => section.offsetTop <= window.scrollY + 200)
+      .pop()
+    this.hash = current && current.id !== 'hero' ? current.id : ''
+  })
+
+  /**
    * Hero type effect
    */
   const typed = select('.typed')
