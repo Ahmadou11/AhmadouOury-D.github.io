@@ -263,7 +263,7 @@ h6 {
 #hero {
   width: 100%;
   min-height: 60vh;
-  background-color: #b1b4b9; /* Gris sobre */
+  background-color: #1a1f33; /* La couleur sombre de votre image */
   position: relative;
   display: flex;
   align-items: center;
@@ -271,8 +271,20 @@ h6 {
   margin: 0;
 }
 
+#hero:before {
+  content: "";
+  background: rgba(5, 13, 24, 0.3);
+  position: absolute;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+
 #hero .hero-container {
   position: relative;
+  z-index: 2;
   min-width: 50px;
   max-width: 100%;
 }
@@ -282,18 +294,18 @@ h6 {
   font-size: 64px;
   font-weight: 700;
   line-height: 1.1;
-  color: #050d18;
+  color: #fff;
 }
 
 #hero p {
-  color: #050d18;
+  color: #fff;
   margin-bottom: 50px;
   font-size: 26px;
   font-family: "Poppins", sans-serif;
 }
 
 #hero p span {
-  color: #050d18;
+  color: #fff;
   padding-bottom: 4px;
   letter-spacing: 1px;
   border-bottom: 3px solid #149ddd;
