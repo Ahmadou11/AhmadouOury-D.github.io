@@ -1522,3 +1522,53 @@ section {
 /*;;;;;;;;;;;;;;;;;;;;;;;;;;;;;*/
 
 
+/*--------------------------------------------------------------
+# Choix de la langue (FR / EN)
+--------------------------------------------------------------*/
+.lang-switch {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+  z-index: 996;
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  background: #fff;
+  border: 1px solid #d1d9e6;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(5, 13, 24, 0.15);
+}
+
+.lang-switch a,
+.lang-switch span {
+  min-width: 40px;
+  padding: 0 10px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 30px;
+  text-align: center;
+  color: #173b6c;
+  transition: 0.3s;
+}
+
+.lang-switch a:hover,
+.lang-switch a:focus-visible {
+  background: #e4edf9;
+}
+
+.lang-switch .lang-current {
+  background: #149ddd;
+  color: #fff;
+}
+
+/* Sur mobile : à gauche du bouton menu, et masqué quand le menu est ouvert */
+@media (max-width: 1199px) {
+  .lang-switch {
+    right: 65px;
+  }
+
+  .mobile-nav-active .lang-switch {
+    display: none;
+  }
+}
